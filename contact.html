@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libaration</title>
+    <!-- link dasyui cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- link css -->
+     <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- header section -->
+   <header>
+  <!-- nav section -->
+  <div class="navbar bg-zinc-950 px-4 md:px-8 shadow-md border-b border-zinc-800">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-white hover:bg-zinc-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </div>
+        <!-- Mobile Menu (Dropdown text black kora hoyeche jate bg-base-100 e sposto dekha jay) -->
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-xl z-50 mt-3 w-52 p-3 shadow-xl border border-base-200 dynamic-fade">
+          <li><a class="font-medium py-2">Home</a></li>
+          <li><a class="font-medium py-2">Document</a></li>
+          <li><a class="font-medium py-2">Interview</a></li>
+          <li><a class="font-medium py-2">Photographs</a></li>
+          <li><a class="font-medium py-2">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Logo text and spelling correction -->
+      <a class="btn btn-ghost text-xl tracking-wide text-white hover:bg-zinc-800 normal-case font-bold">
+        Liberation History
+      </a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-2">
+        <li><a class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Home</a></li>
+        <li><a href="./document.html" id="docu" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Document</a></li>
+        <li><a href="./interview.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Interview</a></li>
+        <li><a href="./photograph.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Photographs</a></li>
+        <li><a href="./contact.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Right side empty space balanced -->
+    <div class="navbar-end hidden lg:flex">
+      <!-- Projon hole ekhane search icon ba button bosto paren -->
+    </div>
+  </div>
+</header>
+
+     <!-- main section -->
+      <main>
+
+<!-- Contact Section -->
+<section class="bg-zinc-950 py-20 px-4">
+
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Heading -->
+        <div class="text-center mb-14">
+
+            <span class="text-red-500 uppercase tracking-widest font-semibold">
+                Contact Us
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mt-3">
+                Let's Connect
+            </h2>
+
+            <p class="text-zinc-400 mt-4 max-w-2xl mx-auto leading-7">
+                Have a question, suggestion, or historical information about
+                the Liberation War? We'd love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+
+            <!-- Contact Information -->
+            <div class="space-y-6">
+
+                <div class="bg-zinc-900 rounded-2xl p-6 border border-zinc-800 hover:border-red-500 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <h3 class="text-xl font-semibold text-white mb-2">
+                        📍 Address
+                    </h3>
+
+                    <p class="text-zinc-400">
+                        Liberation War Archive <br>
+                        Dhaka, Bangladesh
+                    </p>
+                </div>
+
+                <div class="bg-zinc-900 rounded-2xl p-6 border border-zinc-800 hover:border-red-500 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <h3 class="text-xl font-semibold text-white mb-2">
+                        📧 Email
+                    </h3>
+
+                    <p class="text-zinc-400">
+                        wardun.bd@gmail.com
+                    </p>
+                </div>
+
+                <div class="bg-zinc-900 rounded-2xl p-6 border border-zinc-800 hover:border-red-500 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <h3 class="text-xl font-semibold text-white mb-2">
+                        📞 Phone
+                    </h3>
+
+                    <p class="text-zinc-400">
+                        +880 1318-019082
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 shadow-2xl">
+
+                <form id="contactForm" class="space-y-5">
+
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        class="input input-bordered w-full bg-zinc-800 border-zinc-700 text-white focus:border-red-500"
+                        required>
+
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        class="input input-bordered w-full bg-zinc-800 border-zinc-700 text-white focus:border-red-500"
+                        required>
+
+                    <input
+                        type="text"
+                        placeholder="Subject"
+                        class="input input-bordered w-full bg-zinc-800 border-zinc-700 text-white focus:border-red-500"
+                        required>
+
+                    <textarea
+                        placeholder="Write your message..."
+                        class="textarea textarea-bordered w-full h-36 bg-zinc-800 border-zinc-700 text-white focus:border-red-500"
+                        required></textarea>
+
+                    <button
+                        type="submit"
+                        class="btn btn-error w-full text-white font-semibold hover:scale-105 transition duration-300">
+
+                        Submit Message
+
+                    </button>
+
+                </form>
+
+                <p class="text-center text-sm text-zinc-500 mt-5">
+                    We usually respond within 24–48 hours.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- JavaScript -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert(" Thank you! Your message has been submitted successfully.");
+
+    this.reset();
+
+});
+</script>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert(" Your message has been submitted successfully!");
+
+    this.reset();
+
+});
+</script>
+
+
+
+
+
+      </main>
+
+      <!-- footer section -->
+
+      <footer class="max-w[1080px] mx-auto footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault(); 
+
+    alert(" Your message has been submitted successfully!");
+
+    this.reset(); 
+
+});
+</script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>

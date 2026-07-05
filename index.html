@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libaration</title>
+    <!-- link dasyui cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- link css -->
+     <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- header section -->
+   <header>
+  <!-- nav section -->
+  <div class="navbar bg-zinc-950 px-4 md:px-8 shadow-md border-b border-zinc-800">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-white hover:bg-zinc-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </div>
+        <!-- Mobile Menu (Dropdown text black kora hoyeche jate bg-base-100 e sposto dekha jay) -->
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-xl z-50 mt-3 w-52 p-3 shadow-xl border border-base-200 dynamic-fade">
+          <li><a class="font-medium py-2">Home</a></li>
+          <li><a class="font-medium py-2">Document</a></li>
+          <li><a class="font-medium py-2">Interview</a></li>
+          <li><a class="font-medium py-2">Photographs</a></li>
+          <li><a class="font-medium py-2">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Logo text and spelling correction -->
+      <a class="btn btn-ghost text-xl tracking-wide text-white hover:bg-zinc-800 normal-case font-bold">
+        Liberation History
+      </a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-2">
+        <li><a class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Home</a></li>
+        <li><a href="./document.html" id="docu" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Document</a></li>
+        <li><a href="./interview.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Interview</a></li>
+        <li><a href="./photograph.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Photographs</a></li>
+        <li><a href="./contact.html" class="text-zinc-300 hover:text-white hover:bg-zinc-800 font-medium rounded-lg transition-colors">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Right side empty space balanced -->
+    <div class="navbar-end hidden lg:flex">
+      <!-- Projon hole ekhane search icon ba button bosto paren -->
+    </div>
+  </div>
+</header>
+
+     <!-- main section -->
+      <main>
+        <!-- hero section start-->
+        <section>
+  <div class="hero min-h-[85vh] relative overflow-hidden" style="background-image: url('./assets/images/banner.jpg'); background-position: center; background-size: cover;">
+    <!-- Modern Gradient Overlay (Text porar jonne suvidha hobe) -->
+    <div class="hero-overlay bg-gradient-to-r from-zinc-950/90 to-zinc-900/70"></div>
+    
+    <div class="hero-content text-center text-white relative z-10 px-4">
+      <div class="max-w-2xl"> <!-- Content width bariye deya hoyeche jate text bhalo dekhay -->
+        
+        <!-- Badge / Small subtitle -->
+        <span class="inline-block text-xs font-semibold tracking-widest text-red-500 uppercase bg-red-500/10 px-3 py-1 rounded-full mb-4 border border-red-500/20">
+          1971 Archive
+        </span>
+
+        <!-- Title (Spelling Fixed: Liberation) -->
+        <h1 class="mb-6 text-4xl md:text-6xl font-extrabold tracking-tight leading-none bg-clip-text text-transparent bg-gradient-to-b from-white to-zinc-300">
+          Liberation War History
+        </h1>
+        
+        <!-- Description -->
+        <p class="mb-8 text-base md:text-lg text-zinc-300 max-w-lg mx-auto font-normal leading-relaxed">
+          Explore the courageous stories, historical documents, and unforgettable photographs of the 1971 Liberation War of Bangladesh.
+        </p>
+        
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <button class="btn btn-error btn-md md:btn-lg px-8 text-white font-semibold shadow-lg shadow-red-900/30 hover:scale-105 transition-transform duration-200 animate-bounce">
+            Explore Gallery
+          </button>
+          <button class="btn btn-outline btn-md md:btn-lg px-8 text-white border-zinc-400 hover:bg-white hover:text-black hover:border-white transition-all duration-200">
+            Read Documents
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+         <!-- section -2 -->
+          <section class="py-16 bg-zinc-900 px-4 md:px-8">
+  <div class="max-w-6xl mx-auto">
+    
+    <!-- Section Title -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3 tracking-tight">
+        Explore Our Archive
+      </h2>
+      <p class="text-zinc-400 max-w-md mx-auto text-sm md:text-base">
+        Dive deep into the history of 1971 through authentic records, memories, and captured moments.
+      </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Card 1: Documents -->
+      <div class="card bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden shadow-xl hover:border-zinc-700 transition-all duration-300 group">
+        <figure class="overflow-hidden h-48 bg-zinc-800 relative">
+          <!-- Placeholder inline SVG if image is missing -->
+          <div class="absolute inset-0 bg-red-950/20 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img src="./assets/images/card-1.jpg" alt="Documents" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </figure>
+        <div class="card-body p-6 text-white">
+          <div class="badge badge-error badge-outline text-xs mb-2 font-semibold">1971 Records</div>
+          <h3 class="card-title text-xl font-bold mb-2 group-hover:text-red-500 transition-colors">Historical Documents</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+            Access rare declaration papers, wartime diaries, government orders, and newspaper clippings from 1971.
+          </p>
+          <div class="card-actions justify-end">
+           <a href="./document.html">
+             <button class="btn btn-ghost btn-sm text-red-500 hover:bg-red-500/10 gap-2 p-0 px-2 normal-case">
+              View Collection 
+              
+            </button>
+          </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Interviews -->
+      <div class="card bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden shadow-xl hover:border-zinc-700 transition-all duration-300 group">
+        <figure class="overflow-hidden h-48 bg-zinc-800 relative">
+          <div class="absolute inset-0 bg-red-950/20 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img src="./assets/images/card-1.jpg" alt="Interviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </figure>
+        <div class="card-body p-6 text-white">
+          <div class="badge badge-error badge-outline text-xs mb-2 font-semibold">Oral History</div>
+          <h3 class="card-title text-xl font-bold mb-2 group-hover:text-red-500 transition-colors">Heroic Interviews</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+            Listen to first-hand accounts, video testimonies, and powerful stories from Freedom Fighters and eyewitnesses.
+          </p>
+          <div class="card-actions justify-end">
+           <a href="./document.html">
+             <button class="btn btn-ghost btn-sm text-red-500 hover:bg-red-500/10 gap-2 p-0 px-2 normal-case">
+              Listen Now 
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+           </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Photographs -->
+      <div class="card bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden shadow-xl hover:border-zinc-700 transition-all duration-300 group">
+        <figure class="overflow-hidden h-48 bg-zinc-800 relative">
+          <div class="absolute inset-0 bg-red-950/20 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
+          <img src="./assets/images/card-1.jpg" alt="Photographs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </figure>
+        <div class="card-body p-6 text-white">
+          <div class="badge badge-error badge-outline text-xs mb-2 font-semibold">Rare Visuals</div>
+          <h3 class="card-title text-xl font-bold mb-2 group-hover:text-red-500 transition-colors">Rare Photographs</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+            Browse through a curated gallery of historical images capturing the struggle, sacrifice, and victory.
+          </p>
+          <div class="card-actions justify-end">
+            <a href="./document.html">
+              <button class="btn btn-ghost btn-sm text-red-500 hover:bg-red-500/10 gap-2 p-0 px-2 normal-case">
+              Open Gallery 
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+            </a>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- video section -->
+ <section class="bg-black">
+   <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3 tracking-tight">
+        Libaration video
+      </h2>
+      <p class="text-zinc-400 max-w-md mx-auto text-sm md:text-base">
+        Dive deep into the history of 1971 through authentic records, memories, and captured moments.
+      </p>
+    </div>
+    <div class="flex">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/y2g8J0CbJeQ?si=XvjWiAYkZYJ5mqci" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/iDZfDEu4mUs?si=Fjnb64ZENQOW5dT8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/PpGiY2vlFos?si=qyqR0cp6h7-Gyer1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+    
+ </section>
+
+<!-- collops section -->
+ <div tabindex="0" class="collapse collapse-arrow bg-black ">
+  <div class="collapse-title font-semibold text-white">How do I create an account?</div>
+  <div class="collapse-content text-sm text-white">
+    Click the "Sign Up" button in the top right corner and follow the registration process.
+  </div>
+</div>
+      </main>
+
+      <!-- footer section -->
+
+      <footer class="max-w[1080px] mx-auto footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+</body>
+</html>
